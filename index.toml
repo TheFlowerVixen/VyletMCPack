@@ -69,6 +69,11 @@ hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
 
 [[files]]
+file = "mods/caelus.pw.toml"
+hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
 metafile = true
@@ -209,6 +214,11 @@ hash = "efde2b89b63b4f507cfb0c0267328ee24863eec0a32245b56f045b78fbe55238"
 metafile = true
 
 [[files]]
+file = "mods/elytra-slot.pw.toml"
+hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "c875585a3269432ba23b379665cb287bd88517c7dbc1a22d0b5df9294f0a2ba4"
 metafile = true
@@ -281,6 +291,11 @@ metafile = true
 [[files]]
 file = "mods/iris.pw.toml"
 hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+metafile = true
+
+[[files]]
+file = "mods/irisbonk.pw.toml"
+hash = "7871f24e8175a3ed712e8f5d33a042743771b183313183d5530dc1357c40e7c5"
 metafile = true
 
 [[files]]
@@ -494,6 +509,11 @@ hash = "9b18f1c0e25ac587b3b3433d379d6f78b745cc9215f746b4a2162013d1764257"
 metafile = true
 
 [[files]]
+file = "mods/veil-bonk.pw.toml"
+hash = "4bcac2b12c0355cc2e8beb0a8056845e12b1503f1ca31cdb61babd9c30607387"
+metafile = true
+
+[[files]]
 file = "mods/veinminer-client.pw.toml"
 hash = "15f45effca82617edec83f72cdda0852746a354c2158cc2277ae3abbc72dcd24"
 metafile = true
@@ -501,6 +521,11 @@ metafile = true
 [[files]]
 file = "mods/veinminer.pw.toml"
 hash = "03a9564d7cdb16578f46c6f58dcc261968bb440c243ad90229d8ce58aaccc0d3"
+metafile = true
+
+[[files]]
+file = "mods/vista_tv.pw.toml"
+hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
 metafile = true
 
 [[files]]
