@@ -49,6 +49,11 @@ hash = "416b7f130791397fb2ceb9e89ce3fd0e870f207c8e40b759c069cb58b7544314"
 metafile = true
 
 [[files]]
+file = "mods/backbone.pw.toml"
+hash = "58bf5a7b8605f68eeb64a672a467e4ad0943a493d84afdc35669c4a43b9e2a20"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "603cdc47142b5aa5729cbbf265a473574c9e2b55561de4318e9842d3d4b3b995"
 metafile = true
@@ -74,8 +79,28 @@ hash = "992b0dca9683f225fc774d779762d18a009f2d82b9d051e7c0b55a33a95d9238"
 metafile = true
 
 [[files]]
+file = "mods/cardboard-chalk-box.pw.toml"
+hash = "47b9abefe9e5f3bcf97e46a0c70e03ae3921f3c3597c345abbaf01f0c4161044"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
+metafile = true
+
+[[files]]
+file = "mods/chalk-chars.pw.toml"
+hash = "d2af448d2290681195037eb0db0b5ba85fbc5a625e11023948dd87f49b68089c"
+metafile = true
+
+[[files]]
+file = "mods/chalk-extras.pw.toml"
+hash = "47f040b04c7a90260326ed59d04a3ff23339cbf55fbc879eb4e70c829bdc7dfe"
+metafile = true
+
+[[files]]
+file = "mods/chalk-mod.pw.toml"
+hash = "22cd04474139e8f968068be7e9b3f02d2ce1a56b9d701fb309c069ed617723cc"
 metafile = true
 
 [[files]]
@@ -91,6 +116,11 @@ metafile = true
 [[files]]
 file = "mods/connector.pw.toml"
 hash = "a38d72ca403e9064338be6e0cf69532768b0c1aba8f88703a8ce74c2734da522"
+metafile = true
+
+[[files]]
+file = "mods/continuity.pw.toml"
+hash = "2e082857985c7550efdad38a1997b9805051b07fb61b0cd30921e786a8521130"
 metafile = true
 
 [[files]]
@@ -111,6 +141,16 @@ metafile = true
 [[files]]
 file = "mods/cpmsvcc.pw.toml"
 hash = "22498e794ce88fc6c5513063a7b73f411c4f1d567e890d406645514111235b0a"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-climbable-rope.pw.toml"
+hash = "c73ce549af38d330204d65ee56ab8967a52985bb1a91bb1b53ed9abf37a61051"
+metafile = true
+
+[[files]]
+file = "mods/create-aeronautics-offroad-addon-stickywheels.pw.toml"
+hash = "2775edce751c45495239dca97bd753311489b9b5187005277c1d5d959954c6e3"
 metafile = true
 
 [[files]]
@@ -201,6 +241,16 @@ metafile = true
 [[files]]
 file = "mods/default-options.pw.toml"
 hash = "a6967d761dde867ccc1af53dc9f4e530eb9917a9cb21d0fc15708e8cd2c0f2ba"
+metafile = true
+
+[[files]]
+file = "mods/delightful-creators.pw.toml"
+hash = "ead7e6467df904f9fa779c021cff62bbd87e7943f394beec63a7f1ee3a74e4d5"
+metafile = true
+
+[[files]]
+file = "mods/display-delight.pw.toml"
+hash = "063634f47239896738fe3c27d33e3449f6f69cdef4400e2852240b2acf5fdfab"
 metafile = true
 
 [[files]]
@@ -419,6 +469,16 @@ hash = "1fe435750e9ada72bd54b4d1124088e8e9f6401d7710b296b86e8030cf0098cb"
 metafile = true
 
 [[files]]
+file = "mods/places-delight.pw.toml"
+hash = "8f961e03bef87d20b52560183be540e4f7421aac079aa5cbbfd1d6dafdb51c7d"
+metafile = true
+
+[[files]]
+file = "mods/places.pw.toml"
+hash = "68e17695e51133468b9d93c485ce75351a081d6503857d675312db0010f86d5e"
+metafile = true
+
+[[files]]
 file = "mods/platform.pw.toml"
 hash = "9aebf60a4a9bdc08f706430670fde8fad835188cd984645aff540e6c9556236f"
 metafile = true
@@ -466,6 +526,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "2a001cdb3d5ac4970d422914083c27380eba8ebd40dfd435754fe6566ba78beb"
+metafile = true
+
+[[files]]
+file = "mods/some-assembly-required.pw.toml"
+hash = "04f06b630fb9479786c6b86696af543d7108b3dba50f651437c865d02e773a0f"
 metafile = true
 
 [[files]]

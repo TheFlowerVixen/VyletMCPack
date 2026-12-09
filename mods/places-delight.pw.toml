@@ -1,0 +1,13 @@
+name = "Places' Delight"
+filename = "places_delight-1.0.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rEOnSQxu/versions/5VbC4XBB/places_delight-1.0.1-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "5c15d9a401a64b65906820f3f041035e5b9fdd8595b580b6c040036bee7edd84af1b73fae74e30c0fcc74b4bff26984e3d8818d482a4e3cb6972f14ca639c4eb"
+
+[update]
+[update.modrinth]
+mod-id = "rEOnSQxu"
+version = "5VbC4XBB"
