@@ -64,6 +64,11 @@ hash = "438170e7e704a1b8ed67bf0521dc5d77cdeeaabf6f729dba9f8dfdad75330acf"
 metafile = true
 
 [[files]]
+file = "mods/better-modlist.pw.toml"
+hash = "421bb187226a76e25fb0650382cf4b3e2824a8a315241ef3d17a6626be0e1580"
+metafile = true
+
+[[files]]
 file = "mods/blueprint.pw.toml"
 hash = "932b1f0df544525e277b4f75fc47dc9c01d0481d773f026082f1cae5c4afdb69"
 metafile = true
@@ -591,6 +596,11 @@ metafile = true
 [[files]]
 file = "mods/vista_tv.pw.toml"
 hash = "ca0b0a3fd570a7aeb5b8d3d0d1d4e704de2bded2d692bb1702f8c8c03aa612ab"
+metafile = true
+
+[[files]]
+file = "mods/voxy-worldgen.pw.toml"
+hash = "f2a83eaee57d5dac4d7dd3631ee44c277e01747955e9f5b4e022ffffd0edb61e"
 metafile = true
 
 [[files]]
